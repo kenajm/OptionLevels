@@ -1,10 +1,10 @@
 {
   "symbol": "DAX",
   "asOf": "2026-12-09T14:50:00Z",
-  "spot": 26000,
+  "spot": 25920,
   "callWall": 26500,
   "putWall": 25500,
   "maxPain": 26000,
-  "gammaFlip": 25850,
+  "gammaFlip": 25800,
   "highOi": [25000, 25500, 26000, 26500, 27000]
 }
