@@ -1,0 +1,10 @@
+{
+  "symbol": "SPX",
+  "asOf": "2026-12-09T14:00:00Z",
+  "spot": 7257,
+  "callWall": 7300,
+  "putWall": 7150,
+  "maxPain": 7295,
+  "gammaFlip": 7260,
+  "highOi": [7100, 7200, 7300, 7400]
+}
