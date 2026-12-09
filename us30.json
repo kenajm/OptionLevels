@@ -1,0 +1,11 @@
+{
+  "symbol": "US30",
+  "asOf": "2026-12-09T17:13:00Z",
+  "spot": 50622,
+  "callWall": 52100,
+  "putWall": 50000,
+  "maxPain": 0,
+  "gammaFlip": 51012,
+  "highOi": [50000, 50500, 51000, 52000, 52500],
+  "source": "OpticAlpha DIA GEX x100 (spot 506.48, callWall 521, putWall 500, zeroGamma 510.12), 2026-12-09T17:13Z; spot cross-checked vs Dow 50622.04"
+}

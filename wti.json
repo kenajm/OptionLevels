@@ -1,0 +1,11 @@
+{
+  "symbol": "WTI",
+  "asOf": "2026-12-09T17:17:00Z",
+  "spot": 82.4,
+  "callWall": 90,
+  "putWall": 70,
+  "maxPain": 0,
+  "gammaFlip": 0,
+  "highOi": [75, 80, 85, 90, 95],
+  "source": "FlashAlpha WTI/CL GEX, 2026-12-09 12:17 ET (gammaFlip withheld by source, maxPain paywalled)"
+}

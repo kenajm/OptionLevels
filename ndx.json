@@ -1,0 +1,11 @@
+{
+  "symbol": "NDX",
+  "asOf": "2026-12-09T17:00:00Z",
+  "spot": 26718,
+  "callWall": 27000,
+  "putWall": 26000,
+  "maxPain": 26690,
+  "gammaFlip": 27424,
+  "highOi": [26000, 26500, 26700, 27000, 27500],
+  "source": "ZeroGEX (free GEX page), 2026-12-09 12:00 ET"
+}

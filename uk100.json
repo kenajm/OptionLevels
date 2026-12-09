@@ -1,0 +1,11 @@
+{
+  "symbol": "UK100",
+  "asOf": "2026-12-09T17:20:00Z",
+  "spot": 10978,
+  "callWall": 11000,
+  "putWall": 10800,
+  "maxPain": 10950,
+  "gammaFlip": 10900,
+  "highOi": [10700, 10800, 10900, 11000, 11100],
+  "source": "Estimated from FTSE 100 spot 10978.17 (Yahoo ^FTSE) using round strikes - no free UK100 GEX provider available"
+}
