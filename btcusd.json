@@ -1,0 +1,11 @@
+{
+  "symbol": "BTCUSD",
+  "asOf": "2026-12-11T11:20:02Z",
+  "spot": 47068,
+  "callWall": 60000,
+  "putWall": 45000,
+  "maxPain": 64000,
+  "gammaFlip": 54407,
+  "highOi": [45000, 50000, 60000, 62000, 80000],
+  "source": "Deribit BTC options public API, 2026-12-11T11:20Z; call/put walls, high OI and zero-gamma from expiries <=30d; maxPain from 25DEC26 (largest near-term OI)"
+}
